@@ -20,7 +20,7 @@
         <li><a href="#discografia">Discografia</a></li>
         <li><a href="#videollamada">Conoce a Michael</a></li>
         <li><a href="#contacto">Contacto</a></li>
-        <li><a href="#"><i class="fa-solid fa-cart-shopping"></i> Carrito</a></li>
+        <li><a href="finalizar.html"><i class="fa-solid fa-cart-shopping"></i> Carrito <span id="contador-carrito" class="contador">0</span></a></li>
       </ul>
     </nav>
     
@@ -33,6 +33,8 @@
   <section class="hero">
     <h1>Pagina de Fan Oficial de Michael Jackson</h1>
     <p>Discografia, informacion biografica y contenido exclusivo. Incorporamos una nueva seccion con contenido especial para nuestros fans, ahora puedes hacer una videollamada de 15min con Michael Jackson y conocer a tu artista favorito. ¡Reserva Ya tu turno!</p>
+    <p class="hora-api">Hora en Buenos Aires: <time id="hora-actual">Consultando...</time></p>
+    <p id="estado-hora" class="estado-hora" role="status" aria-live="polite"></p>
     <a href="#videollamada" class="boton">¡Reserva Ya!</a>
   </section>
 
@@ -56,7 +58,7 @@
           <h3>Invincible</h3>
           <p>Álbum número 10 de Michael Jackson, lanzado en 2001. Incluye 16 canciones, con sencillos como "You Rock My World"</p>
           <span class="precio">$100.000</span>
-          <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
+          <button onclick="agregarProducto(1)"><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
         </div>
       </article>
 
@@ -68,7 +70,7 @@
           <h3>HIStory: Past, Present and Future</h3>
           <p>Álbum número 9 de Michael Jackson, lanzado en 1995 contiene dos discos el primero HIStory Begins y el segundo disco HIStory Continues. Incluye 15 canciones cada disco, con sencillos como "Heal the World"</p>
           <span class="precio">$115.000</span>
-          <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
+          <button onclick="agregarProducto(2)"><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
         </div>
       </article>
 
@@ -80,7 +82,7 @@
           <h3>Dangerous</h3>
           <p>Álbum número 8 de Michael Jackson, lanzado en 1991. Incluye 14 canciones, con sencillos como "Black or White"</p>
           <span class="precio">$90.000</span>
-          <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
+          <button onclick="agregarProducto(3)"><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
         </div>
       </article>
 
@@ -92,7 +94,7 @@
           <h3>Bad</h3>
           <p>Álbum número 7 de Michael Jackson, lanzado en 1987. Incluye 11 canciones, con sencillos como "Bad"</p>
           <span class="precio">$80.000</span>
-          <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
+          <button onclick="agregarProducto(4)"><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
         </div>
       </article>
 
@@ -104,7 +106,7 @@
           <h3>Thriller</h3>
           <p>Álbum número 6 de Michael Jackson, lanzado en 1982. Incluye 9 canciones, con sencillos como "Billie Jean"</p>
           <span class="precio">$95.000</span>
-          <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
+          <button onclick="agregarProducto(5)"><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
         </div>
       </article>
 
@@ -116,7 +118,7 @@
           <h3>Off the Wall</h3>
           <p>Álbum número 5 de Michael Jackson, lanzado en 1979. Incluye 10 canciones, con sencillos como "Don't Stop 'Til You Get Enough"</p>
           <span class="precio">$75.000</span>
-          <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
+          <button onclick="agregarProducto(6)"><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
         </div>
       </article>
       
@@ -125,7 +127,7 @@
 
   <!-- Seccion de contacto: datos a la izquierda, mapa a la derecha -->
   <section id="contacto" class="contenedor">
-    <a href="discografias.html" class="boton">Ver todas las discografías</a>
+    <a href="discografias.html" class="boton boton-discografias">Ver todas las discografías</a>
 
     <div class="formulario-contacto">
       <h2 class="titulo-seccion">Contacto</h2>
@@ -209,5 +211,9 @@
   <p class="copyright">&copy; 2026 Michael Jackson Fan Page </p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/hora.js"></script>
 </body>
 </html>

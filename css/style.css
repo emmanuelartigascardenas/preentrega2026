@@ -86,6 +86,17 @@ header {
     margin-bottom: 10px;
   }
 
+.hora-api {
+    margin-top: 16px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+.estado-hora {
+    min-height: 1.5em;
+    font-size: 13px;
+  }
+
 .boton {
     display: inline-block;
     margin-top: 20px;
@@ -99,6 +110,11 @@ header {
 
 .boton:hover {
     background: #FFC107;
+  }
+
+.boton-discografias {
+    display: table;
+    margin: 20px auto 0;
   }
 
   /* ============================================================
@@ -272,12 +288,12 @@ footer {
      Otro flex: datos a un lado y el mapa al otro.
      Con flex-wrap, en celular el mapa baja abajo de los datos.
      ============================================================ */
-  .formulario-contacto {
+.formulario-contacto {
     color: white;
     text-align: center;
     padding: 60px 20px;
   }
-  .bloque-contacto {
+.bloque-contacto {
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
@@ -308,7 +324,7 @@ footer {
   }
 
   /* Los iconos quedan todos alineados a la misma distancia */
-  .datos-contacto li i {
+.datos-contacto li i {
     color: #2F8F83;
     width: 22px;
   }
@@ -343,4 +359,104 @@ footer {
     min-height: 340px;
     border: 0;                /* saca el borde gris que trae el iframe */
     display: block;
+  }
+
+.contador {
+    display: inline-block;
+    min-width: 22px;
+    padding: 1px 6px;
+    border-radius: 50%;
+    background: #FFD34D;
+    color: #222;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+  }
+
+.bloque-checkout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: flex-start;
+  }
+
+.resumen-carrito,
+.formulario-compra {
+    flex: 1 1 320px;
+    padding: 25px;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    background: white;
+  }
+
+.resumen-carrito h2,
+.formulario-compra h2 {
+    margin-bottom: 15px;
+    color: #492525;
+    font-size: 21px;
+  }
+
+.item-carrito {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #EEE;
+  }
+
+.item-nombre {
+    flex: 1;
+  }
+
+.item-precio {
+    font-weight: bold;
+  }
+
+.item-carrito button {
+    border: 0;
+    background: none;
+    color: #C94F4F;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+.carrito-vacio a {
+    color: #2F8F83;
+  }
+
+.total {
+    margin: 20px 0 15px;
+    color: #1F6F66;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+.boton-secundario {
+    padding: 8px 16px;
+    border: 1px solid #C94F4F;
+    border-radius: 6px;
+    background: none;
+    color: #C94F4F;
+    cursor: pointer;
+  }
+
+.formulario-compra label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+
+.formulario-compra input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+    font-size: 15px;
+  }
+
+.formulario-compra .boton {
+    border: 0;
+    cursor: pointer;
+    font-size: 15px;
   }
